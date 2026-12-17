@@ -36,4 +36,4 @@
 
 <br>
 
-GPG Key: `F687 8831 BE35 FA38`
+GPG Key: `B733 7FFC 3DEE 6C75`
